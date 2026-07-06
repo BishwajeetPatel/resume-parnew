@@ -1,0 +1,35 @@
+Job Title: Backend Software Engineer
+
+Company: Rooman Technologies
+
+About the Role:
+We are looking for a Backend Software Engineer with 3+ years of experience to
+join our platform team. You will design and build scalable APIs, work closely
+with the data team, and help us move to a microservices architecture.
+
+Required Skills:
+- Python
+- Django or FastAPI
+- SQL and PostgreSQL
+- REST API design
+- Docker
+- Git
+
+Nice to Have:
+- AWS
+- Kubernetes
+- Redis
+- Experience with machine learning pipelines
+
+Requirements:
+- Bachelor's degree in Computer Science or a related field
+- 3+ years of professional software engineering experience
+- Strong understanding of system design and database design
+- Good communication and teamwork skills
+
+Responsibilities:
+- Build and maintain backend services in Python
+- Design REST APIs consumed by web and mobile clients
+- Write clean, tested, well-documented code
+- Collaborate with product and data teams on new features
+- Participate in code reviews and mentor junior engineers

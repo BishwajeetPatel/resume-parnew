@@ -1,0 +1,17 @@
+Tom Baker
+tom.baker@email.com | (555) 333-2211
+
+Summary
+DevOps engineer with 5 years experience, strong infra background, some backend Python.
+
+Skills
+Python, Docker, Kubernetes, AWS, Terraform, CI/CD, Jenkins, Git, Linux, Bash, SQL
+
+Experience
+DevOps Engineer, Skyline Cloud (2019 - present)
+- Manages Kubernetes clusters across 3 AWS regions
+- Wrote Python automation scripts for infra provisioning
+- Built CI/CD pipelines with Jenkins and Docker
+
+Education
+Bachelor of Science in Information Technology, Purdue University (2019)

@@ -1,0 +1,17 @@
+Nina Patel
+nina.patel@email.com | +91 98111 22233
+
+Summary
+Product manager with technical background, 5 years experience. Exploring engineering roles.
+
+Skills
+SQL, Communication, Leadership, Project Management, Stakeholder Management, Agile, Jira
+
+Experience
+Product Manager, Loopwave (2020 - present)
+- Managed roadmap for a backend platform team
+- Wrote SQL queries for product analytics
+- Coordinated with engineering on API requirements
+
+Education
+Bachelor of Business Administration, Symbiosis (2019)

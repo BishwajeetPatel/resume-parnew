@@ -1,0 +1,21 @@
+Priya Menon
+priya.menon@email.com | +91 98765 43210
+
+Summary
+Full-stack developer with 4 years experience, recently focused on backend APIs.
+
+Skills
+Python, FastAPI, SQL, MySQL, Docker, Git, JavaScript, React
+
+Experience
+Software Engineer, Finlytics (2020 - present)
+- Built FastAPI microservices for a fintech risk platform
+- Wrote SQL queries and optimized MySQL database performance
+- Collaborated with data team on ML pipeline integration
+
+Junior Developer, Webnest (2019 - 2020)
+- Built React frontend components
+- Basic REST API work in Flask
+
+Education
+Bachelor of Engineering in Information Technology, VTU (2019)

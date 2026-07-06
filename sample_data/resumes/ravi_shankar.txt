@@ -1,0 +1,17 @@
+Ravi Shankar
+ravi.shankar@email.com | +91 90000 11122
+
+Summary
+Data engineer with 4 years experience, some backend API exposure.
+
+Skills
+Python, SQL, Pandas, NumPy, ETL, Data Engineering, Docker, Git, AWS
+
+Experience
+Data Engineer, Marketpulse Analytics (2020 - present)
+- Built ETL pipelines in Python processing 10M+ rows/day
+- Wrote SQL-heavy reporting jobs on AWS Redshift
+- Occasional Flask APIs for internal dashboards
+
+Education
+Bachelor of Technology in Computer Science, Anna University (2020)

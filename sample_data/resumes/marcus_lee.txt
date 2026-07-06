@@ -1,0 +1,16 @@
+Marcus Lee
+marcus.lee@email.com | (555) 222-3344
+
+Summary
+Frontend-focused engineer exploring backend roles. 3 years experience.
+
+Skills
+JavaScript, TypeScript, React, Next.js, HTML, CSS, Node.js, Git
+
+Experience
+Frontend Engineer, Bright Retail (2021 - present)
+- Built React/Next.js storefront used by 500k monthly users
+- Some Node.js/Express API work for internal tools
+
+Education
+Bachelor of Arts in Computer Science, UC Davis (2021)

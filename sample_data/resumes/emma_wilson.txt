@@ -1,0 +1,16 @@
+Emma Wilson
+emma.wilson@email.com | (555) 777-8899
+
+Summary
+Recent graduate, internship experience in backend development.
+
+Skills
+Python, Flask, SQL, Git, HTML, CSS
+
+Experience
+Software Engineering Intern, GreenBridge (Summer 2023)
+- Built small Flask API for internal tool
+- Wrote SQL queries against a PostgreSQL database
+
+Education
+Bachelor of Science in Computer Science, University of Michigan (2024)

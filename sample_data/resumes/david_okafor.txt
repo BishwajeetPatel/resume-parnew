@@ -1,0 +1,17 @@
+David Okafor
+david.okafor@email.com | (555) 987-6543
+
+Summary
+Junior developer, 1 year of experience, eager to grow into backend engineering.
+
+Skills
+Python, Flask, Git, HTML, CSS, JavaScript
+
+Experience
+Junior Software Developer, StartHub (2023 - present)
+- Built small internal Flask apps
+- Fixed bugs in a legacy PHP codebase
+- Wrote unit tests
+
+Education
+Bachelor of Science in Computer Science, University of Lagos (2023)
